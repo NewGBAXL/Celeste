@@ -1,0 +1,57 @@
+#pragma once
+
+#include <system/shared_ptr.h>
+
+#include "CutsceneEntity.h"
+
+namespace Celeste
+{
+class Level;
+class Player;
+} // namespace Celeste
+namespace System
+{
+namespace Collections
+{
+class IEnumerator;
+} // namespace Collections
+} // namespace System
+
+namespace Celeste {
+
+// Token: 0x02000163 RID: 355
+class CS03_Diary : public CutsceneEntity
+{
+    typedef CS03_Diary ThisType;
+    typedef CutsceneEntity BaseType;
+    
+    typedef ::System::BaseTypesInfo<BaseType> ThisTypeBaseTypesInfo;
+    RTTI_INFO_DECL();
+    
+public:
+
+    CS03_Diary(System::SharedPtr<Player> player);
+    
+    void OnBegin(System::SharedPtr<Celeste::Level> level) override;
+    void OnEnd(System::SharedPtr<Celeste::Level> level) override;
+    
+protected:
+
+    virtual ~CS03_Diary();
+    
+    #ifdef ASPOSE_GET_SHARED_MEMBERS
+    void GetSharedMembers(System::Object::shared_members_type& result) const override;
+    #endif
+    
+    
+private:
+
+    System::SharedPtr<Player> player;
+    
+    System::SharedPtr<System::Collections::IEnumerator> Routine();
+    
+};
+
+} // namespace Celeste
+
+

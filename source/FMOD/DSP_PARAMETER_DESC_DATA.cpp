@@ -1,0 +1,11 @@
+#include "FMOD/DSP_PARAMETER_DESC_DATA.h"
+
+namespace FMOD {
+
+RTTI_INFO_IMPL_HASH(2256362984u, ::FMOD::DSP_PARAMETER_DESC_DATA, ThisTypeBaseTypesInfo);
+
+DSP_PARAMETER_DESC_DATA::DSP_PARAMETER_DESC_DATA() : datatype(0)
+{
+}
+
+} // namespace FMOD

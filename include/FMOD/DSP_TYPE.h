@@ -1,0 +1,49 @@
+#pragma once
+
+namespace FMOD {
+
+// Token: 0x02000074 RID: 116
+enum class DSP_TYPE
+{
+    UNKNOWN,
+    MIXER,
+    OSCILLATOR,
+    LOWPASS,
+    ITLOWPASS,
+    HIGHPASS,
+    ECHO,
+    FADER,
+    FLANGE,
+    DISTORTION,
+    NORMALIZE,
+    LIMITER,
+    PARAMEQ,
+    PITCHSHIFT,
+    CHORUS,
+    VSTPLUGIN,
+    WINAMPPLUGIN,
+    ITECHO,
+    COMPRESSOR,
+    SFXREVERB,
+    LOWPASS_SIMPLE,
+    DELAY,
+    TREMOLO,
+    LADSPAPLUGIN,
+    SEND,
+    RETURN,
+    HIGHPASS_SIMPLE,
+    PAN,
+    THREE_EQ,
+    FFT,
+    LOUDNESS_METER,
+    ENVELOPEFOLLOWER,
+    CONVOLUTIONREVERB,
+    CHANNELMIX,
+    TRANSCEIVER,
+    OBJECTPAN,
+    MULTIBAND_EQ
+};
+
+} // namespace FMOD
+
+

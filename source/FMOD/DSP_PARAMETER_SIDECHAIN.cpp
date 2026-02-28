@@ -1,0 +1,11 @@
+#include "FMOD/DSP_PARAMETER_SIDECHAIN.h"
+
+namespace FMOD {
+
+RTTI_INFO_IMPL_HASH(1565584410u, ::FMOD::DSP_PARAMETER_SIDECHAIN, ThisTypeBaseTypesInfo);
+
+DSP_PARAMETER_SIDECHAIN::DSP_PARAMETER_SIDECHAIN() : sidechainenable(0)
+{
+}
+
+} // namespace FMOD

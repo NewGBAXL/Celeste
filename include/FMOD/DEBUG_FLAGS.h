@@ -1,0 +1,32 @@
+#pragma once
+
+#include <system/enum_helpers.h>
+#include <cstdint>
+
+namespace FMOD {
+
+// Token: 0x0200000C RID: 12
+enum class DEBUG_FLAGS : uint32_t
+{
+    NONE = 0U,
+    ERROR = 1U,
+    WARNING = 2U,
+    LOG = 4U,
+    TYPE_MEMORY = 256U,
+    TYPE_FILE = 512U,
+    TYPE_CODEC = 1024U,
+    TYPE_TRACE = 2048U,
+    DISPLAY_TIMESTAMPS = 65536U,
+    DISPLAY_LINENUMBERS = 131072U,
+    DISPLAY_THREAD = 262144U
+};
+
+DECLARE_ENUM_OPERATORS(FMOD::DEBUG_FLAGS);
+DECLARE_USING_GLOBAL_OPERATORS
+
+} // namespace FMOD
+
+DECLARE_USING_ENUM_OPERATORS(FMOD);
+
+
+

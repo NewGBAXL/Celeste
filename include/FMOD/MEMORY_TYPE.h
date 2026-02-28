@@ -1,0 +1,31 @@
+#pragma once
+
+#include <system/enum_helpers.h>
+#include <cstdint>
+
+namespace FMOD {
+
+// Token: 0x0200000D RID: 13
+enum class MEMORY_TYPE : uint32_t
+{
+    NORMAL = 0U,
+    STREAM_FILE = 1U,
+    STREAM_DECODE = 2U,
+    SAMPLEDATA = 4U,
+    DSP_BUFFER = 8U,
+    PLUGIN = 16U,
+    XBOX360_PHYSICAL = 1048576U,
+    PERSISTENT = 2097152U,
+    SECONDARY = 4194304U,
+    ALL = 4294967295U
+};
+
+DECLARE_ENUM_OPERATORS(FMOD::MEMORY_TYPE);
+DECLARE_USING_GLOBAL_OPERATORS
+
+} // namespace FMOD
+
+DECLARE_USING_ENUM_OPERATORS(FMOD);
+
+
+

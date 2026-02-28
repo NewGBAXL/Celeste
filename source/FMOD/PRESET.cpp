@@ -1,0 +1,129 @@
+#include "FMOD/PRESET.h"
+
+#include "FMOD/REVERB_PROPERTIES.h"
+
+namespace FMOD {
+
+RTTI_INFO_IMPL_HASH(417846747u, ::FMOD::PRESET, ThisTypeBaseTypesInfo);
+
+REVERB_PROPERTIES PRESET::OFF()
+{
+    return REVERB_PROPERTIES(1000.f, 7.f, 11.f, 5000.f, 100.f, 100.f, 100.f, 250.f, 0.f, 20.f, 96.f, -80.f);
+}
+
+REVERB_PROPERTIES PRESET::GENERIC()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 83.f, 100.f, 100.f, 250.f, 0.f, 14500.f, 96.f, -8.f);
+}
+
+REVERB_PROPERTIES PRESET::PADDEDCELL()
+{
+    return REVERB_PROPERTIES(170.f, 1.f, 2.f, 5000.f, 10.f, 100.f, 100.f, 250.f, 0.f, 160.f, 84.f, -7.8f);
+}
+
+REVERB_PROPERTIES PRESET::ROOM()
+{
+    return REVERB_PROPERTIES(400.f, 2.f, 3.f, 5000.f, 83.f, 100.f, 100.f, 250.f, 0.f, 6050.f, 88.f, -9.4f);
+}
+
+REVERB_PROPERTIES PRESET::BATHROOM()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 54.f, 100.f, 60.f, 250.f, 0.f, 2900.f, 83.f, 0.5f);
+}
+
+REVERB_PROPERTIES PRESET::LIVINGROOM()
+{
+    return REVERB_PROPERTIES(500.f, 3.f, 4.f, 5000.f, 10.f, 100.f, 100.f, 250.f, 0.f, 160.f, 58.f, -19.f);
+}
+
+REVERB_PROPERTIES PRESET::STONEROOM()
+{
+    return REVERB_PROPERTIES(2300.f, 12.f, 17.f, 5000.f, 64.f, 100.f, 100.f, 250.f, 0.f, 7800.f, 71.f, -8.5f);
+}
+
+REVERB_PROPERTIES PRESET::AUDITORIUM()
+{
+    return REVERB_PROPERTIES(4300.f, 20.f, 30.f, 5000.f, 59.f, 100.f, 100.f, 250.f, 0.f, 5850.f, 64.f, -11.7f);
+}
+
+REVERB_PROPERTIES PRESET::CONCERTHALL()
+{
+    return REVERB_PROPERTIES(3900.f, 20.f, 29.f, 5000.f, 70.f, 100.f, 100.f, 250.f, 0.f, 5650.f, 80.f, -9.8f);
+}
+
+REVERB_PROPERTIES PRESET::CAVE()
+{
+    return REVERB_PROPERTIES(2900.f, 15.f, 22.f, 5000.f, 100.f, 100.f, 100.f, 250.f, 0.f, 20000.f, 59.f, -11.3f);
+}
+
+REVERB_PROPERTIES PRESET::ARENA()
+{
+    return REVERB_PROPERTIES(7200.f, 20.f, 30.f, 5000.f, 33.f, 100.f, 100.f, 250.f, 0.f, 4500.f, 80.f, -9.6f);
+}
+
+REVERB_PROPERTIES PRESET::HANGAR()
+{
+    return REVERB_PROPERTIES(10000.f, 20.f, 30.f, 5000.f, 23.f, 100.f, 100.f, 250.f, 0.f, 3400.f, 72.f, -7.4f);
+}
+
+REVERB_PROPERTIES PRESET::CARPETTEDHALLWAY()
+{
+    return REVERB_PROPERTIES(300.f, 2.f, 30.f, 5000.f, 10.f, 100.f, 100.f, 250.f, 0.f, 500.f, 56.f, -24.f);
+}
+
+REVERB_PROPERTIES PRESET::HALLWAY()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 59.f, 100.f, 100.f, 250.f, 0.f, 7800.f, 87.f, -5.5f);
+}
+
+REVERB_PROPERTIES PRESET::STONECORRIDOR()
+{
+    return REVERB_PROPERTIES(270.f, 13.f, 20.f, 5000.f, 79.f, 100.f, 100.f, 250.f, 0.f, 9000.f, 86.f, -6.f);
+}
+
+REVERB_PROPERTIES PRESET::ALLEY()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 86.f, 100.f, 100.f, 250.f, 0.f, 8300.f, 80.f, -9.8f);
+}
+
+REVERB_PROPERTIES PRESET::FOREST()
+{
+    return REVERB_PROPERTIES(1500.f, 162.f, 88.f, 5000.f, 54.f, 79.f, 100.f, 250.f, 0.f, 760.f, 94.f, -12.3f);
+}
+
+REVERB_PROPERTIES PRESET::CITY()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 67.f, 50.f, 100.f, 250.f, 0.f, 4050.f, 66.f, -26.f);
+}
+
+REVERB_PROPERTIES PRESET::MOUNTAINS()
+{
+    return REVERB_PROPERTIES(1500.f, 300.f, 100.f, 5000.f, 21.f, 27.f, 100.f, 250.f, 0.f, 1220.f, 82.f, -24.f);
+}
+
+REVERB_PROPERTIES PRESET::QUARRY()
+{
+    return REVERB_PROPERTIES(1500.f, 61.f, 25.f, 5000.f, 83.f, 100.f, 100.f, 250.f, 0.f, 3400.f, 100.f, -5.f);
+}
+
+REVERB_PROPERTIES PRESET::PLAIN()
+{
+    return REVERB_PROPERTIES(1500.f, 179.f, 100.f, 5000.f, 50.f, 21.f, 100.f, 250.f, 0.f, 1670.f, 65.f, -28.f);
+}
+
+REVERB_PROPERTIES PRESET::PARKINGLOT()
+{
+    return REVERB_PROPERTIES(1700.f, 8.f, 12.f, 5000.f, 100.f, 100.f, 100.f, 250.f, 0.f, 20000.f, 56.f, -19.5f);
+}
+
+REVERB_PROPERTIES PRESET::SEWERPIPE()
+{
+    return REVERB_PROPERTIES(2800.f, 14.f, 21.f, 5000.f, 14.f, 80.f, 60.f, 250.f, 0.f, 3400.f, 66.f, 1.2f);
+}
+
+REVERB_PROPERTIES PRESET::UNDERWATER()
+{
+    return REVERB_PROPERTIES(1500.f, 7.f, 11.f, 5000.f, 10.f, 100.f, 100.f, 250.f, 0.f, 500.f, 92.f, 7.f);
+}
+
+} // namespace FMOD

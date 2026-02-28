@@ -1,0 +1,11 @@
+#include "FMOD/DSP_PARAMETER_OVERALLGAIN.h"
+
+namespace FMOD {
+
+RTTI_INFO_IMPL_HASH(2932166460u, ::FMOD::DSP_PARAMETER_OVERALLGAIN, ThisTypeBaseTypesInfo);
+
+DSP_PARAMETER_OVERALLGAIN::DSP_PARAMETER_OVERALLGAIN() : linear_gain(0), linear_gain_additive(0)
+{
+}
+
+} // namespace FMOD

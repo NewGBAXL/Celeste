@@ -1,0 +1,25 @@
+#pragma once
+
+namespace FMOD {
+
+// Token: 0x02000099 RID: 153
+enum class DSP_MULTIBAND_EQ_FILTER_TYPE
+{
+    DISABLED,
+    LOWPASS_12DB,
+    LOWPASS_24DB,
+    LOWPASS_48DB,
+    HIGHPASS_12DB,
+    HIGHPASS_24DB,
+    HIGHPASS_48DB,
+    LOWSHELF,
+    HIGHSHELF,
+    PEAKING,
+    BANDPASS,
+    NOTCH,
+    ALLPASS
+};
+
+} // namespace FMOD
+
+

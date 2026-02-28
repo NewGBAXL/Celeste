@@ -1,0 +1,25 @@
+#pragma once
+
+namespace FMOD {
+
+// Token: 0x0200009E RID: 158
+enum class DSP_SFXREVERB
+{
+    DECAYTIME,
+    EARLYDELAY,
+    LATEDELAY,
+    HFREFERENCE,
+    HFDECAYRATIO,
+    DIFFUSION,
+    DENSITY,
+    LOWSHELFFREQUENCY,
+    LOWSHELFGAIN,
+    HIGHCUT,
+    EARLYLATEMIX,
+    WETLEVEL,
+    DRYLEVEL
+};
+
+} // namespace FMOD
+
+

@@ -1,0 +1,42 @@
+#pragma once
+
+#include <system/enum_helpers.h>
+#include <cstdint>
+
+namespace FMOD {
+
+namespace Studio {
+
+// Token: 0x020000D5 RID: 213
+enum class EVENT_CALLBACK_TYPE : uint32_t
+{
+    CREATED = 1U,
+    DESTROYED = 2U,
+    STARTING = 4U,
+    STARTED = 8U,
+    RESTARTED = 16U,
+    STOPPED = 32U,
+    START_FAILED = 64U,
+    CREATE_PROGRAMMER_SOUND = 128U,
+    DESTROY_PROGRAMMER_SOUND = 256U,
+    PLUGIN_CREATED = 512U,
+    PLUGIN_DESTROYED = 1024U,
+    TIMELINE_MARKER = 2048U,
+    TIMELINE_BEAT = 4096U,
+    SOUND_PLAYED = 8192U,
+    SOUND_STOPPED = 16384U,
+    REAL_TO_VIRTUAL = 32768U,
+    VIRTUAL_TO_REAL = 65536U,
+    ALL = 4294967295U
+};
+
+DECLARE_ENUM_OPERATORS(FMOD::Studio::EVENT_CALLBACK_TYPE);
+DECLARE_USING_GLOBAL_OPERATORS
+
+} // namespace Studio
+} // namespace FMOD
+
+DECLARE_USING_ENUM_OPERATORS(FMOD::Studio);
+
+
+

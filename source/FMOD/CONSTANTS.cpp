@@ -1,0 +1,12 @@
+#include "FMOD/CONSTANTS.h"
+
+namespace FMOD {
+
+RTTI_INFO_IMPL_HASH(3505391315u, ::FMOD::CONSTANTS, ThisTypeBaseTypesInfo);
+
+const int32_t CONSTANTS::MAX_CHANNEL_WIDTH = 32;
+const int32_t CONSTANTS::MAX_LISTENERS = 8;
+const int32_t CONSTANTS::REVERB_MAXINSTANCES = 4;
+const int32_t CONSTANTS::MAX_SYSTEMS = 8;
+
+} // namespace FMOD
